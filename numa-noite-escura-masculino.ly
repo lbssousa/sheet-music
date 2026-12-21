@@ -8,7 +8,7 @@
   composer = "M.: Trad. ucraniana (autor desconhecido)"
   arranger = "Adapt.: Laércio de Sousa"
   copyright = "© 2023–2026 Laercio de Sousa. Publicado sob uma licença Creative Commons BY-SA 4.0."
-  tagline = "Atualizado em 20/12/2026"
+  tagline = "Atualizado em 21/12/2026"
 }
 
 % Pauta levemente reduzida (padrão: 20) para a partitura caber em 4 páginas.
@@ -395,7 +395,7 @@ verseLeadSheet = \lyricmode {
   es -- tá~o -- lhan -- do pa -- ra ti. __
 }
 
-soprano = \relative c' {
+soprano = \relative c'' {
   \global
   % introdução
   fis2.(\p |
@@ -498,7 +498,7 @@ soprano = \relative c' {
   fis1\fermata |
 }
 
-mezzoSoprano = \relative c' {
+mezzoSoprano = \relative c'' {
   \global
   % introdução
   cis2. |
@@ -601,7 +601,7 @@ mezzoSoprano = \relative c' {
   dis1\fermata |
 }
 
-alto = \relative c' {
+alto = \relative c'' {
   \global
   % introdução
   a2.( |
@@ -937,7 +937,7 @@ choirPart = \new ChoirStaff <<
     instrumentName = "Tenor"
     shortInstrumentName = "T."
   } <<
-    \clef "treble_8"
+    \clef treble
     \new Voice = "soprano" { \voiceOne \soprano }
     \new Voice = "mezzo-soprano" { \voiceTwo \mezzoSoprano }
     \new Voice = "alto" { \voiceTwo \alto }
