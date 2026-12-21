@@ -808,12 +808,23 @@ tenor = \relative c {
 }
 
 verseChoir = \lyricmode {
-  Uuh... _ _ _ _ _ _ _ _
+  % introdução e estrofe 1
+  Uuh... _ _ _ _
+  % refrão 1: "Aah..." no primeiro compasso, "Uuh..." no último
   Aah... _ _ _ _ _ _ _
-  Uuh... _ _ _ _ _
+  Uuh...
+  % estrofe 2
+  _ _ _ _ _
+  % refrão 2
   Aah... _ _ _ _ _ _ _
-  Uuh... _ _ _ _ _
-  Aah... _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+  Uuh...
+  % estrofe 3
+  _ _ _ _ _
+  % refrão 3 (segue direto para o refrão final, sem "Uuh...")
+  Aah... _ _ _ _ _ _ _
+  % refrão final (modulação)
+  Aah... _ _ _ _ _ _ _
+  Uuh...
 }
 
 leadSheetPart = <<
