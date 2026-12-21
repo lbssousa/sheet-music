@@ -930,6 +930,26 @@ verseChoir = \lyricmode {
   Uuh...
 }
 
+% Timbres MIDI do coro, acompanhando as vocalizações da letra do coro:
+% "Uuh..." -> voice oohs; "Aah..." -> choir aahs. Durações em colcheias,
+% conforme a \estrutura (compassos de 3/4 = 6, 4/4 = 8, 7/8 = 7, 2/4 = 4).
+timbresCoro = {
+  % introdução e estrofe 1: "Uuh..."
+  \set Staff.midiInstrument = "voice oohs"  s8*120
+  % refrão 1: "Aah..." até o último compasso
+  \set Staff.midiInstrument = "choir aahs"  s8*60
+  % último compasso do refrão 1 e estrofe 2: "Uuh..."
+  \set Staff.midiInstrument = "voice oohs"  s8*105
+  % refrão 2: "Aah..."
+  \set Staff.midiInstrument = "choir aahs"  s8*60
+  % último compasso do refrão 2 e estrofe 3: "Uuh..."
+  \set Staff.midiInstrument = "voice oohs"  s8*109
+  % refrão 3 e refrão final: "Aah..."
+  \set Staff.midiInstrument = "choir aahs"  s8*128
+  % último compasso: "Uuh..."
+  \set Staff.midiInstrument = "voice oohs"  s8*8
+}
+
 leadSheetPart = <<
   \new ChordNames \chordNames
   \new Staff \with {
@@ -949,6 +969,7 @@ choirPart = \new ChoirStaff <<
     shortInstrumentName = "T."
   } <<
     \clef treble
+    \timbresCoro
     \new Voice = "soprano" { \voiceOne \soprano }
     \new Voice = "mezzo-soprano" { \voiceTwo \mezzoSoprano }
     \new Voice = "alto" { \voiceTwo \alto }
@@ -962,6 +983,7 @@ choirPart = \new ChoirStaff <<
     shortInstrumentName = "B."
   } <<
     \clef bass
+    \timbresCoro
     \new Voice = "tenor" { \voiceOne \tenor }
     \new Voice = "bass" { \voiceTwo \bass }
   >>
