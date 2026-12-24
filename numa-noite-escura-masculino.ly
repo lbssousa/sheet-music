@@ -919,9 +919,8 @@ verseChoir = \lyricmode {
   _ _ _ _ _
   % refrão 3 (segue direto para o refrão final, sem "Uuh...")
   Aah... _ _ _ _ _ _ _
-  % refrão final (modulação)
-  Aah... _ _ _ _ _ _ _
-  Uuh...
+  % refrão final (modulação): "Aah..." até o fim
+  Aah...
 }
 
 % Timbres MIDI do coro, acompanhando as vocalizações da letra do coro:
@@ -938,10 +937,8 @@ timbresCoro = {
   \set Staff.midiInstrument = "choir aahs"  s8*60
   % último compasso do refrão 2 e estrofe 3: "Uuh..."
   \set Staff.midiInstrument = "voice oohs"  s8*105
-  % refrão 3 e refrão final: "Aah..."
-  \set Staff.midiInstrument = "choir aahs"  s8*128
-  % último compasso: "Uuh..."
-  \set Staff.midiInstrument = "voice oohs"  s8*8
+  % refrão 3 e refrão final: "Aah..." até o fim
+  \set Staff.midiInstrument = "choir aahs"  s8*136
 }
 
 leadSheetPart = <<
