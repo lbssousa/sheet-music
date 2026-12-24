@@ -1,0 +1,90 @@
+% Letra de "Numa Noite Escura", extraída de numa-noite-escura-*.ly.
+% Compilar com: latexmk -lualatex numa-noite-escura-letra.tex
+\documentclass[12pt]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[brazilian]{babel}
+\usepackage{fontspec}
+\setmainfont{EB Garamond}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+
+\title{Numa Noite Escura}
+\author{Laércio de Sousa}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Estrofe: número à esquerda, versos alinhados
+\newcommand{\estrofe}[2]{%
+  \par\noindent\makebox[2em][l]{\textbf{#1}}%
+  \begin{minipage}[t]{\dimexpr\linewidth-2em\relax}#2\end{minipage}\par\bigskip}
+\newcommand{\refrao}{\estrofe{R.}{\itshape
+  Dorme, dorme, ó Jesus pequenino,\\
+  dorme, minha estrelinha!\\
+  Teu destino, ó meu querido,\\
+  eu canto para ti.}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge Numa Noite Escura}\par\smallskip
+  {\Large (В Темную Нічку)}\par\smallskip
+  {\large\scshape cantiga natalina}\par\medskip
+  {\small M.: Trad. ucraniana (autor desconhecido) \quad·\quad Adapt.: Laércio de Sousa}
+\end{center}
+
+\vspace{2.5em}
+
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+\estrofe{1.}{%
+  Numa noite escura\\
+  sobre Belém,\\
+  surgiu uma estrela brilhante,\\
+  cobrindo a terra de luz.\\[0.6em]
+  A mais pura Virgem,\\
+  a Noiva Santa,\\
+  em uma gruta humilde,\\
+  um filho deu à luz.}
+
+\refrao
+
+\estrofe{2.}{%
+  Com ternura ela o beijou,\\
+  com um véu o cobriu,\\
+  para dormir o colocou\\
+  e este acalanto começou:\\[0.6em]
+  Filho, tu crescerás,\\
+  um varão tu serás\\
+  e para o mundo, meu filho,\\
+  meu bebezinho, irás.}
+
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\refrao
+
+\estrofe{3.}{%
+  O amor do Senhor,\\
+  a verdade de Deus,\\
+  e a fé ao mundo,\\
+  ao teu povo, trarás.\\[0.6em]
+  A verdade viverá\\
+  do pecado livrará,\\
+  mas no Calvário\\
+  meu bebezinho morrerá.}
+
+\refrao
+
+\estrofe{}{\itshape
+  Dorme, dorme, ó Jesus pequenino,\\
+  dorme, dorme, minha luz!\\
+  O mundo inteiro, com esperança,\\
+  está olhando para ti.}
+\end{minipage}
+
+\vfill
+\begin{center}\footnotesize
+  © 2023–2026 Laercio de Sousa. Publicado sob uma licença Creative Commons BY-SA 4.0.
+\end{center}
+
+\end{document}
