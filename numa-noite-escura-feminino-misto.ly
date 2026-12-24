@@ -266,7 +266,7 @@ melody = \relative c'' {
   % estrofe 2
   cis4 fis e8 fis |
   cis4. r8 a8 b |
-  cis4 fis e8[( fis]) |
+  cis4 fis e8 fis |
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
   b8 b b a8 gis2 |
   r8 gis8 a b a8 gis gis fis16[( e]) |
@@ -352,7 +352,7 @@ verseLeadSheet = \lyricmode {
 
   \set stanza = "2."
   Com ter -- nu -- ra~e -- la~o bei -- jou,
-  com um véu o co -- briu,
+  e em fai -- xas o~en -- vol -- veu,
   pa -- ra __ dor -- mir o co -- lo -- cou
   e~es -- te~a -- ca -- lan -- to co -- me -- çou:
   
@@ -387,7 +387,7 @@ verseLeadSheet = \lyricmode {
   eu __ can -- to pa -- ra ti.
   
   Dor -- me, dor -- me~ó Je -- sus pe -- que -- ni -- no,
-  dor -- me, dor -- me, mi -- nha luz!
+  dor -- me, dor -- me, mi -- nha flor!
   O mun -- do~in -- tei -- ro, com es -- pe -- ran -- ça,
   es -- tá~o -- lhan -- do pa -- ra ti. __
 }
