@@ -802,6 +802,109 @@ tenor = \relative c {
   b1\fermata |
 }
 
+% Baixo: o da versão masculina, mas as notas que ficariam graves demais em
+% ré menor (abaixo de fá2) sobem uma oitava, em uníssono com o tenor.
+bass = \relative c {
+  \global
+  % introdução
+  fis2.( |
+  cis2 cis2 |
+  fis2.)~ |
+  fis2.~ |
+
+  % estrofe 1
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e2.. |
+  fis1~ |
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e2.. |
+  fis1 |
+
+  % refrão
+  a,1 |
+  b1 |
+  a1 |
+  e'1 |
+  a,1 |
+  b1 |
+  a1 |
+  e'2 |
+  fis2~ |
+  fis2. |
+
+  % estrofe 2
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e1 |
+  fis1~ |
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e2.. |
+  fis1 |
+
+  % refrão
+  a,1 |
+  b1 |
+  a1 |
+  e'1 |
+  a,1 |
+  b1 |
+  a1 |
+  e'2 |
+  fis2~ |
+  fis2. |
+
+  % estrofe 3
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e2.. |
+  fis1~ |
+  fis2.~ |
+  fis2.~ |
+  fis2.~ |
+  fis2. |
+  e1~ |
+  e1 |
+  fis1 |
+
+  % refrão
+  a,1 |
+  b1 |
+  a1 |
+  e'1 |
+  a,1 |
+  b1 |
+  a1 |
+  e'1 |
+
+  % refrão final (modulação)
+  \key gis \minor b1 |
+  cis1 |
+  b1 |
+  fis'1 |
+  b,1 |
+  cis1 |
+  b1 |
+  fis'1 |
+  b,1\fermata |
+}
 verseChoir = \lyricmode {
   % introdução e estrofe 1
   Uuh... _ _ _ _
@@ -868,12 +971,20 @@ choirPart = \new ChoirStaff <<
   } \lyricsto "soprano" \verseChoir
   \new Staff \with {
     midiInstrument = "voice oohs"
-    instrumentName = "Tenor"
-    shortInstrumentName = "T."
+    instrumentName = \markup \center-column { "Tenor" "Baixo" }
+    shortInstrumentName = "T./B."
   } <<
     \clef bass
     \timbresCoro
-    \new Voice = "tenor" { \tenor }
+    \new Voice = "tenor" { \voiceOne \tenor }
+    % Nos uníssonos com o tenor, o LilyPond não funde semibreves: as
+    % notas do baixo se sobrepõem às do tenor, sem deslocamento. Toda nota
+    % pontuada do baixo é uníssono, então os pontos dele ficam ocultos
+    % para não aparecerem duplicados.
+    \new Voice = "bass" \with {
+      \override NoteColumn.ignore-collision = ##t
+      \hide Dots
+    } { \voiceTwo \bass }
   >>
 >>
 
