@@ -26,7 +26,9 @@ global = {
 
 % Estrutura métrica: cada compasso começa sobre uma sílaba tônica; as
 % sílabas átonas do início de cada verso (anacruse) fecham o compasso anterior.
+% O 7/8 não tem agrupamento padrão no LilyPond: colcheias em 2+2+3.
 estrutura = {
+  \tempo 4 = 60
   % introdução
   \time 3/4 s1*3/4
   \time 4/4 s1
@@ -39,14 +41,14 @@ estrutura = {
   s1*3/4
   s1*3/4
   \time 4/4 s1
-  \time 7/8 s8*7
+  \time 2,2,3 7/8 s8*7
   \time 4/4 s1
   \time 3/4 s1*3/4
   s1*3/4
   s1*3/4
   s1*3/4
   \time 4/4 s1
-  \time 7/8 s8*7
+  \time 2,2,3 7/8 s8*7
   \time 4/4 s1
 
   % refrão
@@ -74,7 +76,7 @@ estrutura = {
   s1*3/4
   s1*3/4
   \time 4/4 s1
-  \time 7/8 s8*7
+  \time 2,2,3 7/8 s8*7
   \time 4/4 s1
 
   % refrão
@@ -95,7 +97,7 @@ estrutura = {
   s1*3/4
   s1*3/4
   \time 4/4 s1
-  \time 7/8 s8*7
+  \time 2,2,3 7/8 s8*7
   \time 4/4 s1
   \time 3/4 s1*3/4
   s1*3/4
@@ -236,28 +238,28 @@ melody = \relative c'' {
   r2 a8 b |
 
   % estrofe 1
-  cis4 fis e8[( fis]) |
+  cis4 fis e8( fis) |
   cis4. r8 a8 b |
-  cis4 fis e8[( fis]) |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 fis e8( fis) |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b4 b8 a8 gis4 gis |
-  r8 gis8 a b a8 gis8 fis16[( e]) |
+  r8 gis8 a b a8 gis8 fis16( e) |
   fis2 r4 a8 b |
-  cis4 fis e8[( fis]) |
-  cis4. r8 a8[( b]) |
-  cis4 fis e8[( fis]) |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 fis e8( fis) |
+  cis4. r8 a8( b) |
+  cis4 fis e8( fis) |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b4. a8 gis4 gis |
-  r8 gis8 a b a8( gis8) fis16[( e]) |
+  r8 gis8 a b a8( gis8) fis16( e) |
   fis2 r4 a8 b |
 
   % refrão
-  cis4 e8 e e4 e8 d16[( cis]) |
+  cis4 e8 e e4 e8 d16( cis) |
   d4. d4 r8 a8 b |
-  cis4 e8 e e4.( \tuplet 3/2 { cis16[ e cis]) } |
+  cis4 e8 e e4.( \tuplet 3/2 { cis16 e cis) } |
   b2 r4 a8 b |
-  cis4. e8 e4 e8 d16[( cis]) |
-  d4. d4 r8 cis8[( d]) |
+  cis4. e8 e4 e8 d16( cis) |
+  d4. d4 r8 cis8( d) |
   e4. cis8 e4. cis8 |
   b2( |
   cis2) |
@@ -267,63 +269,63 @@ melody = \relative c'' {
   cis4 fis e8 fis |
   cis4. r8 a8 b |
   cis4 fis e8 fis |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b8 b b a8 gis2 |
-  r8 gis8 a b a8 gis gis fis16[( e]) |
+  r8 gis8 a b a8 gis gis fis16( e) |
   fis2 r4 a8 b |
   cis4 fis e8 fis |
   cis4. r8 a8 b |
-  cis4 fis e8[( fis]) |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 fis e8( fis) |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b4 b8 a8 gis4 gis |
-  r8 gis8 a b a8 gis8 fis16[( e]) |
+  r8 gis8 a b a8 gis8 fis16( e) |
   fis2 r4 a8 b |
 
   % refrão
-  cis4 e8 e e4 e8 d16[( cis]) |
+  cis4 e8 e e4 e8 d16( cis) |
   d4. d4 r8 a8 b |
-  cis4 e8 e e4.( \tuplet 3/2 { cis16[ e cis]) } |
+  cis4 e8 e e4.( \tuplet 3/2 { cis16 e cis) } |
   b2 r4 a8 b |
-  cis4. e8 e4 e8 d16[( cis]) |
-  d4. d4 r8 cis8[( d]) |
+  cis4. e8 e4 e8 d16( cis) |
+  d4. d4 r8 cis8( d) |
   e4. cis8 e4. cis8 |
   b2( |
   cis2) |
   r2 a8 b |
 
   % estrofe 3
-  cis4 fis e8[( fis]) |
+  cis4 fis e8( fis) |
   cis4. r8 a8 b |
-  cis4 fis e8[( fis]) |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 fis e8( fis) |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b4.( a8) gis2 |
-  r8 gis8 a[( b]) a8 gis8 fis16[( e]) |
+  r8 gis8 a( b) a8 gis8 fis16( e) |
   fis2 r4 a8 b |
   cis4 fis e8 fis |
   cis4. r8 a8 b |
   cis4 fis e8 fis |
-  cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
+  cis4 r8 cis8 \tuplet 3/2 { b16( cis b) } a8 |
   b4.( a8) gis2 |
-  r8 gis8 a b a8 gis gis fis16[( e]) |
+  r8 gis8 a b a8 gis gis fis16( e) |
   fis2 r4 a8 b |
 
   % refrão
-  cis4 e8 e e4 e8 d16[( cis]) |
+  cis4 e8 e e4 e8 d16( cis) |
   d4. d4 r8 a8 b |
-  cis4 e8 e e4.( \tuplet 3/2 { cis16[ e cis]) } |
+  cis4 e8 e e4.( \tuplet 3/2 { cis16 e cis) } |
   b2 r4 a8 b |
-  cis4. e8 e4 e8 d16[( cis]) |
-  d4. d4 r8 cis8[( d]) |
+  cis4. e8 e4 e8 d16( cis) |
+  d4. d4 r8 cis8( d) |
   e4. cis8 e4. cis8 |
   b2 r4 b8 cis |
 
   % refrão final (modulação)
   \key gis \minor
-  dis4 fis8 fis fis4 fis8 e16[( dis]) |
+  dis4 fis8 fis fis4 fis8 e16( dis) |
   e4. e4 r8 b8 cis |
-  dis4. fis8 fis4. \tuplet 3/2 { dis16[( fis dis]) } |
+  dis4. fis8 fis4. \tuplet 3/2 { dis16( fis dis) } |
   cis2 r8 b8 b cis |
-  dis4. fis8 fis4 fis8 e16[( dis]) |
+  dis4. fis8 fis4 fis8 e16( dis) |
   e4. e4 r8 dis8 e |
   fis4. dis8 fis4. dis8 |
   cis2( dis4 cis |
@@ -889,7 +891,6 @@ choirPart = \new ChoirStaff <<
   >>
   \layout { }
   \midi {
-    \tempo 4=70
     % As cifras não geram som no MIDI.
     \context {
       \ChordNames
