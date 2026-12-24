@@ -8,7 +8,7 @@
   composer = "M.: Trad. ucraniana (autor desconhecido)"
   arranger = "Adapt.: Laércio de Sousa"
   copyright = "© 2023–2026 Laercio de Sousa. Publicado sob uma licença Creative Commons BY-SA 4.0."
-  tagline = "Atualizado em 21/12/2026"
+  tagline = "Atualizado em 24/12/2026"
 }
 
 % Pauta levemente reduzida (padrão: 20) para a partitura caber em 4 páginas.
@@ -99,8 +99,7 @@ estrutura = {
   \time 4/4 s1
   \time 3/4 s1*3/4
   s1*3/4
-  \time 2/4 s1*2/4
-  \time 3/4 s1*3/4
+  s1*3/4
   s1*3/4
   \time 4/4 s1
   s1
@@ -200,7 +199,6 @@ chordNames = \chordmode {
   fis2.:m s4 |
   s2. |
   s2. |
-  s2 |
   s2. |
   s2. |
   e1 |
@@ -251,7 +249,7 @@ melody = \relative c'' {
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
   b4. a8 gis4 gis |
   r8 gis8 a b a8( gis8) fis16[( e]) |
-  fis2 r4 a8[( b]) |
+  fis2 r4 a8 b |
 
   % refrão
   cis4 e8 e e4 e8 d16[( cis]) |
@@ -279,7 +277,7 @@ melody = \relative c'' {
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
   b4 b8 a8 gis4 gis |
   r8 gis8 a b a8 gis8 fis16[( e]) |
-  fis2 r4 a8[( b]) |
+  fis2 r4 a8 b |
 
   % refrão
   cis4 e8 e e4 e8 d16[( cis]) |
@@ -302,13 +300,12 @@ melody = \relative c'' {
   r8 gis8 a[( b]) a8 gis8 fis16[( e]) |
   fis2 r4 a8 b |
   cis4 fis e8 fis |
-  cis4. r8 a8 a |
-  a4 a8 b |
+  cis4. r8 a8 b |
   cis4 fis e8 fis |
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
   b4.( a8) gis2 |
   r8 gis8 a b a8 gis gis fis16[( e]) |
-  fis2 r4 a8[( b]) |
+  fis2 r4 a8 b |
 
   % refrão
   cis4 e8 e e4 e8 d16[( cis]) |
@@ -318,7 +315,7 @@ melody = \relative c'' {
   cis4. e8 e4 e8 d16[( cis]) |
   d4. d4 r8 cis8[( d]) |
   e4. cis8 e4. cis8 |
-  b2 r4 b8[( cis]) |
+  b2 r4 b8 cis |
 
   % refrão final (modulação)
   \key gis \minor
@@ -348,7 +345,7 @@ verseLeadSheet = \lyricmode {
   
   % refrão
   \set stanza = "R."
-  Dor -- me, meu Je -- sus pe -- que -- ni -- no,
+  Dor -- me, dor -- me~ó Je -- sus pe -- que -- ni -- no,
   dor -- me, mi -- nha~es -- tre -- li -- nha!
   Teu des -- ti -- no, ó  meu que -- ri -- do,
   eu __ can -- to pa -- ra ti. __
@@ -366,7 +363,7 @@ verseLeadSheet = \lyricmode {
   
   % refrão
   \set stanza = "R."
-  Dor -- me, meu Je -- sus pe -- que -- ni -- no,
+  Dor -- me, dor -- me~ó Je -- sus pe -- que -- ni -- no,
   dor -- me, mi -- nha~es -- tre -- li -- nha!
   Teu des -- ti -- no, ó  meu que -- ri -- do,
   eu __ can -- to pa -- ra ti. __
@@ -378,18 +375,18 @@ verseLeadSheet = \lyricmode {
   ao teu __ po -- vo, tra -- rás.
   
   A ver -- da -- de vi -- ve -- rá
-  e~os gri -- lhões do pe -- ca -- do que -- bra -- rá,
+  do pe -- ca -- do li -- vra -- rá,
   mas no __ Cal -- vá -- rio
   meu be -- be -- zi -- nho mor -- re -- rá.
   
   % refrão
   \set stanza = "R."
-  Dor -- me, meu Je -- sus pe -- que -- ni -- no,
+  Dor -- me, dor -- me~ó Je -- sus pe -- que -- ni -- no,
   dor -- me, mi -- nha~es -- tre -- li -- nha!
   Teu des -- ti -- no, ó  meu que -- ri -- do,
   eu __ can -- to pa -- ra ti.
   
-  Dor -- me, meu Je -- sus pe -- que -- ni -- no,
+  Dor -- me, dor -- me~ó Je -- sus pe -- que -- ni -- no,
   dor -- me, dor -- me, mi -- nha luz!
   O mun -- do~in -- tei -- ro, com es -- pe -- ran -- ça,
   es -- tá~o -- lhan -- do pa -- ra ti. __
@@ -469,7 +466,6 @@ soprano = \relative c'' {
   fis1~ |
   fis2.~ |
   fis2.~ |
-  fis2~ |
   fis2.~ |
   fis2. |
   e1~ |
@@ -572,7 +568,6 @@ mezzoSoprano = \relative c'' {
   cis1~ |
   cis2.~ |
   cis2.~ |
-  cis2~ |
   cis2.~ |
   cis2. |
   b1~ |
@@ -675,7 +670,6 @@ alto = \relative c'' {
   a1~ |
   a2.~ |
   a2.~ |
-  a2~ |
   a2.~ |
   a2. |
   gis1~ |
@@ -778,7 +772,6 @@ tenor = \relative c {
   fis1~ |
   fis2.~ |
   fis2.~ |
-  fis2~ |
   fis2.~ |
   fis2. |
   e1~ |
@@ -881,7 +874,6 @@ bass = \relative c, {
   fis1~ |
   fis2.~ |
   fis2.~ |
-  fis2~ |
   fis2.~ |
   fis2. |
   e1~ |
@@ -943,7 +935,7 @@ timbresCoro = {
   % refrão 2: "Aah..."
   \set Staff.midiInstrument = "choir aahs"  s8*60
   % último compasso do refrão 2 e estrofe 3: "Uuh..."
-  \set Staff.midiInstrument = "voice oohs"  s8*109
+  \set Staff.midiInstrument = "voice oohs"  s8*105
   % refrão 3 e refrão final: "Aah..."
   \set Staff.midiInstrument = "choir aahs"  s8*128
   % último compasso: "Uuh..."
