@@ -237,8 +237,8 @@ melody = \relative c'' {
 
   % estrofe 1
   cis4 fis e8[( fis]) |
-  cis4. r8 a8[( b]) |
-  cis4( fis) e8[( fis]) |
+  cis4. r8 a8 b |
+  cis4 fis e8[( fis]) |
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
   b4 b8 a8 gis4 gis |
   r8 gis8 a b a8 gis8 fis16[( e]) |
@@ -271,7 +271,7 @@ melody = \relative c'' {
   b8 b b a8 gis2 |
   r8 gis8 a b a8 gis gis fis16[( e]) |
   fis2 r4 a8 b |
-  cis4 fis e8[( fis]) |
+  cis4 fis e8 fis |
   cis4. r8 a8 b |
   cis4 fis e8[( fis]) |
   cis4 r8 cis8 \tuplet 3/2 { b16[( cis b]) } a8 |
@@ -334,7 +334,7 @@ verseLeadSheet = \lyricmode {
   % Letra segue aqui.
   \set stanza = "1."
   Nu -- ma noi -- te~es -- cu -- ra
-  so -- bre __ Be -- lém,
+  lá no céu de Be -- lém,
   sur -- giu~u -- ma~es -- tre -- la bri -- lhan -- te,
   co -- brin -- do~a ter -- ra de __ luz.
 
@@ -356,9 +356,9 @@ verseLeadSheet = \lyricmode {
   pa -- ra __ dor -- mir o co -- lo -- cou
   e~es -- te~a -- ca -- lan -- to co -- me -- çou:
   
-  Fi -- lho, tu cres -- ce -- rás,
+  Meu Fi -- lhi -- nho, cres -- ce -- rás,
   um va -- rão tu se -- rás
-  e pa -- ra~o mun -- do, meu fi -- lho,
+  e pa -- ra~o mun -- do, um di -- a,
   meu be -- be -- zi -- nho, i -- rás.
   
   % refrão
