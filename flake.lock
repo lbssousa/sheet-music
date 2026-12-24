@@ -18,7 +18,29 @@
     },
     "root": {
       "inputs": {
+        "nixpkgs": [
+          "texlive-nix",
+          "nixpkgs"
+        ],
+        "texlive-nix": "texlive-nix"
+      }
+    },
+    "texlive-nix": {
+      "inputs": {
         "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797859214,
+        "narHash": "sha256-FqfbcmrpIIHFyEXQSziHXdrJayUlSXQ7ZE9zDfvsibQ=",
+        "owner": "lbssousa",
+        "repo": "texlive-nix",
+        "rev": "e16baf5f8972cc2725c51a6809edf76ecbd57753",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lbssousa",
+        "repo": "texlive-nix",
+        "type": "github"
       }
     }
   },
