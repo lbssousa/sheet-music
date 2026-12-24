@@ -374,7 +374,7 @@ verseLeadSheet = \lyricmode {
   e~a fé __ ao mun -- do,
   ao teu __ po -- vo, tra -- rás.
   
-  A ver -- da -- de vi -- ve -- rá
+  A ver -- da -- de vi -- ve -- rá,
   do pe -- ca -- do li -- vra -- rá,
   mas no __ Cal -- vá -- rio
   meu be -- be -- zi -- nho mor -- re -- rá.
